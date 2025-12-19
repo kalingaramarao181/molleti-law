@@ -1,0 +1,22 @@
+/* GLOBAL WEBSITE BACKGROUND */
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-image: url("/public/images/main-bg.png"); 
+  /* 👆 replace with your actual background image path */
+
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  /* fallback background color */
+  background-color: #1a1a1a;
+
+  font-family: "Georgia", serif;
+}
